@@ -223,6 +223,3 @@ cmake --build build-cmake --parallel
 
 ---
 
-## Ссылка на Git-репозиторий
-
-`https://github.com/<ваш-логин>/PlatformDemo` — замените на реальный адрес после публикации.
